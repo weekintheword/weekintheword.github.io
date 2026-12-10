@@ -28,13 +28,13 @@ window.WITW_CONFIG = {
      publishes; returns 404 until then — that is expected. */
   rss: "https://feeds.buzzsprout.com/2670555.rss",
 
-  /* ★ TRAILER / PREVIEW AUDIO — the homepage player reads its
-     file from this ONE value. Currently a short voice preview
-     cut from David & Sarah's audition samples (their real
-     show voices). When the final trailer MP3 is ready, drop
-     it in the repo (e.g. assets/audio/trailer.mp3) and change
-     this value to its path or URL — nothing else to edit. */
-  trailerAudio: "assets/audio/preview-david-and-sarah.mp3",
+  /* ★ TRAILER AUDIO — the homepage player reads its file from
+     this ONE value. This is the show's launch trailer (89.9 s),
+     produced 2026-12-10 with David & Sarah's locked voices.
+     To swap in a future trailer, drop the MP3 in the repo
+     (e.g. assets/audio/trailer.mp3) and change this value to
+     its path or URL — nothing else to edit. */
+  trailerAudio: "assets/audio/trailer-launch.mp3",
 
   /* Social profiles (live now). */
   social: {
