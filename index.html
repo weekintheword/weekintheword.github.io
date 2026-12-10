@@ -88,19 +88,27 @@
 
   <section class="player-section" aria-labelledby="preview-h">
     <div class="wrap">
-      <div class="player-card">
-        <img src="assets/img/week-ring-disc.png" alt="" aria-hidden="true" width="76" height="76">
-        <div class="player-main">
-          <p class="player-kicker" id="preview-h">Episode 0 — Preview · arrives Saturday, December 26, 2026</p>
-          <p class="player-title">The launch trailer — hear the show before Episode 0</p>
-          <!-- Player source comes from TRAILER_AUDIO_URL (trailerAudio in assets/js/config.js) -->
-          <audio id="trailer-audio" controls preload="metadata" src="assets/audio/trailer-launch.mp3" aria-label="The Week in the Word — launch trailer">
-            Your browser doesn't support audio playback — you can
-            <a href="assets/audio/trailer-launch.mp3">download the trailer</a> instead.
-          </audio>
-          <p class="player-note">Ninety seconds with David Cole and Sarah Bennett: what the show is,
-          how each week works, and the first Selah verse. The full preview episode lands December 26.</p>
+      <div class="player-card player-card-video">
+        <div class="player-head">
+          <img src="assets/img/week-ring-disc.png" alt="" aria-hidden="true" width="76" height="76">
+          <div class="player-main">
+            <p class="player-kicker" id="preview-h">Episode 0 — Preview · arrives Saturday, December 26, 2026</p>
+            <p class="player-title">Watch the launch trailer</p>
+          </div>
         </div>
+        <!-- Launch trailer: a static YouTube embed. To swap in a future
+             trailer, change the video ID in the iframe src below. -->
+        <div class="video-embed">
+          <iframe src="https://www.youtube-nocookie.com/embed/hd-WJMUJXrU"
+            title="The Week in the Word — launch trailer (YouTube)"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+        </div>
+        <p class="player-note">Ninety seconds with David Cole and Sarah Bennett: what the show is,
+        how each week works, and the first Selah verse. The full preview episode lands December 26.</p>
+        <p class="player-watch"><a href="https://youtu.be/hd-WJMUJXrU">Watch on YouTube</a></p>
       </div>
     </div>
   </section>

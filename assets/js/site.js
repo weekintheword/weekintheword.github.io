@@ -32,11 +32,6 @@
     if (url) el.setAttribute("href", url);
   }
 
-  function wireTrailer() {
-    var audio = document.getElementById("trailer-audio");
-    if (audio && cfg.trailerAudio) audio.src = cfg.trailerAudio;
-  }
-
   function wireCopyRss() {
     var btn = document.getElementById("copy-rss");
     if (!btn) return;
@@ -72,7 +67,6 @@
     for (i = 0; i < nodes.length; i++) wireListen(nodes[i]);
     nodes = document.querySelectorAll("[data-config]");
     for (i = 0; i < nodes.length; i++) wireConfig(nodes[i]);
-    wireTrailer();
     wireCopyRss();
   });
 })();

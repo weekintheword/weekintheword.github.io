@@ -28,13 +28,11 @@ window.WITW_CONFIG = {
      publishes; returns 404 until then — that is expected. */
   rss: "https://feeds.buzzsprout.com/2670555.rss",
 
-  /* ★ TRAILER AUDIO — the homepage player reads its file from
-     this ONE value. This is the show's launch trailer (89.9 s),
-     produced 2026-12-10 with David & Sarah's locked voices.
-     To swap in a future trailer, drop the MP3 in the repo
-     (e.g. assets/audio/trailer.mp3) and change this value to
-     its path or URL — nothing else to edit. */
-  trailerAudio: "assets/audio/trailer-launch.mp3",
+  /* ★ LAUNCH TRAILER — the homepage player card is a static
+     YouTube embed in index.html (video ID hd-WJMUJXrU, the
+     launch trailer published 2026-12-10). It is NOT driven by
+     this config. To swap in a future trailer, change the video
+     ID in that iframe's src — nothing else to edit. */
 
   /* Social profiles (live now). */
   social: {
