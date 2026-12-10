@@ -10,9 +10,9 @@ Push the folder contents to a repo, enable Pages, and it is live.
 index.html          Home — welcome, Listen buttons, next-episode note, Substack callout
 episodes.html       Episode show notes (Ep 0 + Ep 1; add new episodes per the
                     instructions in the HTML comment at the top of the episode list)
-join.html           Join the Plan — the four joining methods the episodes point to
+join.html           Join the Plan — the three joining methods the episodes point to
 start-here.html     Fallen Behind? Start Here — reset guide (YouVersion Catch Me Up,
-                    Bible Gateway, Logos, print)
+                    the publisher's route, print)
 about.html          Show story, hosts (with AI-host disclosure), full disclaimer set,
                     Scripture translation credits
 assets/css/style.css
