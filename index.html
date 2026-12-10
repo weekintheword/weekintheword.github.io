@@ -6,10 +6,41 @@
 <title>The Week in the Word — The week ahead in Scripture, before you read it</title>
 <meta name="description" content="A weekly podcast companion to The One Year Bible: one story arc from the week ahead, the key verse read in full, and a quiet minute to sit with it. New episodes Saturdays.">
 <link rel="canonical" href="https://weekintheword.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Week in the Word">
+<meta property="og:title" content="The Week in the Word — The week ahead in Scripture, before you read it">
+<meta property="og:description" content="A weekly podcast companion to The One Year Bible: one story arc from the week ahead, the key verse read in full, and a quiet minute to sit with it. New episodes Saturdays.">
+<meta property="og:url" content="https://weekintheword.com/">
+<meta property="og:image" content="https://weekintheword.com/assets/img/week-ring-disc.png">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon-16.png">
 <link rel="apple-touch-icon" href="assets/img/week-ring-disc.png">
 <link rel="stylesheet" href="assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://weekintheword.com/#website",
+      "url": "https://weekintheword.com/",
+      "name": "The Week in the Word",
+      "description": "The week ahead in Scripture, before you read it. A weekly podcast companion to The One Year Bible.",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "PodcastSeries",
+      "@id": "https://weekintheword.com/#podcast",
+      "name": "The Week in the Word",
+      "url": "https://weekintheword.com/",
+      "description": "A weekly podcast companion to The One Year Bible: one story arc from the week ahead, the key verse read in full, and a quiet minute to sit with it. New episodes Saturdays, a day ahead of each Sunday–Saturday reading week.",
+      "inLanguage": "en",
+      "startDate": "2026-12-26",
+      "webFeed": "https://feeds.buzzsprout.com/2670555.rss"
+    }
+  ]
+}
+</script>
 <script src="assets/js/config.js"></script>
 <script src="assets/js/site.js" defer></script>
 </head>
@@ -19,7 +50,7 @@
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="index.html" aria-label="The Week in the Word — home">
-      <img src="assets/img/week-ring-disc.png" alt="" width="46" height="46">
+      <img src="assets/img/week-ring-disc.png" alt="" aria-hidden="true" width="46" height="46">
       <span>
         <span class="brand-name">The Week in the Word</span>
         <span class="brand-tag">The week ahead in Scripture — before you read it</span>
@@ -32,6 +63,7 @@
         <li><a href="join.html">Join the Plan</a></li>
         <li><a href="start-here.html">Fallen Behind?</a></li>
         <li><a href="about.html">About</a></li>
+        <li><a data-config="substack" href="https://weekintheword.substack.com">Substack</a></li>
       </ul>
     </nav>
   </div>
@@ -54,6 +86,25 @@
     <p class="next-episode">Episode 0 — Preview · arrives <strong>Saturday, December 26, 2026</strong></p>
   </div>
 
+  <section class="player-section" aria-labelledby="preview-h">
+    <div class="wrap">
+      <div class="player-card">
+        <img src="assets/img/week-ring-disc.png" alt="" aria-hidden="true" width="76" height="76">
+        <div class="player-main">
+          <p class="player-kicker" id="preview-h">Episode 0 — Preview · arrives Saturday, December 26, 2026</p>
+          <p class="player-title">Hear David &amp; Sarah — a short voice preview</p>
+          <!-- Player source comes from TRAILER_AUDIO_URL (trailerAudio in assets/js/config.js) -->
+          <audio id="trailer-audio" controls preload="metadata" src="assets/audio/preview-david-and-sarah.mp3">
+            Your browser doesn't support audio playback — you can
+            <a href="assets/audio/preview-david-and-sarah.mp3">download the preview</a> instead.
+          </audio>
+          <p class="player-note">Forty seconds with the hosts themselves: David Cole and Sarah Bennett
+          introducing the show. The full preview episode lands December 26.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section aria-labelledby="listen-h">
     <div class="wrap">
       <div class="section-head">
@@ -62,32 +113,129 @@
         <p>The show is a podcast first. Follow it in whichever app you already use —
         a new week lands every Saturday morning, just before the reading week begins.</p>
       </div>
-      <div class="listen-grid">
+      <div class="listen-grid listen-primary">
+        <a class="listen-btn" data-listen="youtube" href="https://www.youtube.com/@WeekInTheWord">
+          <span class="lb-name">YouTube</span>
+          <span class="lb-sub">Watch on YouTube — the video version, every Saturday</span>
+        </a>
+        <a class="listen-btn" data-config="rss" href="https://feeds.buzzsprout.com/2670555.rss">
+          <span class="lb-name">Subscribe via RSS</span>
+          <span class="lb-sub">The podcast feed — works in any podcast app</span>
+        </a>
+        <a class="listen-btn" data-config="substack" href="https://weekintheword.substack.com">
+          <span class="lb-name">Get Launch Email</span>
+          <span class="lb-sub">On Substack — free, starting with Episode 0</span>
+        </a>
+      </div>
+      <div class="rss-copy">
+        <span class="rss-url">https://feeds.buzzsprout.com/2670555.rss</span>
+        <button class="copy-btn" id="copy-rss" type="button" data-url="https://feeds.buzzsprout.com/2670555.rss">Copy RSS Feed URL</button>
+        <span class="copy-status" id="copy-rss-status" role="status" aria-live="polite"></span>
+        <p class="rss-caption">Paste into Apple Podcasts, Pocket Casts, or Overcast to get Episode 0 automatically on Dec 26.</p>
+      </div>
+      <p class="dir-label">Directory listings go live Dec 26</p>
+      <div class="listen-grid listen-muted">
         <a class="listen-btn" data-listen="apple">
           <span class="lb-name">Apple Podcasts</span>
           <span class="lb-sub">Listen on Apple Podcasts</span>
-          <span class="lb-badge">Available at launch</span>
+          <span class="lb-badge">Goes live Dec 26</span>
         </a>
         <a class="listen-btn" data-listen="spotify">
           <span class="lb-name">Spotify</span>
           <span class="lb-sub">Listen on Spotify</span>
-          <span class="lb-badge">Available at launch</span>
+          <span class="lb-badge">Goes live Dec 26</span>
         </a>
         <a class="listen-btn" data-listen="amazon">
           <span class="lb-name">Amazon Music</span>
           <span class="lb-sub">Listen on Amazon Music</span>
-          <span class="lb-badge">Available at launch</span>
-        </a>
-        <a class="listen-btn" data-listen="youtube" href="https://www.youtube.com/@WeekInTheWord">
-          <span class="lb-name">YouTube</span>
-          <span class="lb-sub">Watch the video version</span>
-        </a>
-        <a class="listen-btn" data-config="rss" href="https://feeds.buzzsprout.com/2670555.rss">
-          <span class="lb-name">Any podcast app</span>
-          <span class="lb-sub">Subscribe by RSS feed</span>
+          <span class="lb-badge">Goes live Dec 26</span>
         </a>
       </div>
-      <p class="listen-note">Directory listings go live as Episode 0 publishes — the RSS feed above works in any podcast app the moment the first episode lands.</p>
+      <p class="launch-banner">Want a Saturday morning reminder when Episode 0 goes live?
+      <a data-config="substack" href="https://weekintheword.substack.com">Get the weekly reading guide &amp; Selah verse on Substack →</a></p>
+    </div>
+  </section>
+
+  <section aria-labelledby="inside-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="rule" aria-hidden="true"></div>
+        <h2 id="inside-h">Inside Episode 0 — Previewing Week 1 (Dec 27 – Jan 2)</h2>
+        <p>A first taste of the opening week of the plan — the same ground the preview
+        episode walks on December 26.</p>
+      </div>
+      <div class="reading-card">
+        <h3 class="rc-sub">The story arc</h3>
+        <p class="rc-teaser">Before the first page is even turned, God is already blessing —
+        and before the year has even started, a King is already on His way. The opening week
+        starts at the very beginning: a world made good, and then broken, almost as fast.
+        And alongside it, a second beginning — a baby born in Bethlehem, and a voice in the
+        wilderness getting the world ready.</p>
+        <h3 class="rc-sub">This week's reading tracks</h3>
+        <ul class="track-grid">
+          <li>
+            <span class="track-name">Old Testament</span>
+            <span class="track-range">Genesis 1–4</span>
+            <span class="track-note">The world made — and broken</span>
+          </li>
+          <li>
+            <span class="track-name">New Testament</span>
+            <span class="track-range">Matthew 1–3</span>
+            <span class="track-note">A birth in Bethlehem, a voice in the wilderness</span>
+          </li>
+          <li>
+            <span class="track-name">Psalms</span>
+            <span class="track-range">Psalms 1–2</span>
+            <span class="track-note">The plan's songbook, opened at the very first psalm</span>
+          </li>
+          <li>
+            <span class="track-name">Proverbs</span>
+            <span class="track-range">Proverbs 1</span>
+            <span class="track-note">Wisdom's opening chapter</span>
+          </li>
+        </ul>
+        <p class="rss-caption" style="text-align:left; margin-left:0;">The plan reads a little from each track every day —
+        that's the shape of The One Year Bible. The show covers the week at week level:
+        Genesis 1:1–4:26 and Matthew 1:1–3:6.</p>
+        <h3 class="rc-sub">The Selah verse</h3>
+        <blockquote class="verse">
+          “So God created mankind in his own image, in the image of God he created them;
+          male and female he created them.”
+          <span class="ref">Genesis 1:27 (NIV)</span>
+        </blockquote>
+        <p>The first thing the Bible says about you. In Episode 0, Sarah reads it in full —
+        then leaves a quiet minute to sit with it.</p>
+        <p><a class="rc-link" href="/episodes">Read full episode notes →</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="substack-h">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="rule" aria-hidden="true"></div>
+        <h2 id="substack-h">From our Substack</h2>
+        <p><a data-config="substack" href="https://weekintheword.substack.com">The Week in the Word on Substack</a>
+        is the show's email home — the weekly email, the full show notes, and the listener
+        guides all live there.</p>
+      </div>
+      <!-- No public posts yet (checked 2026-12-10): this feature block stands in for
+           latest-post cards. When posts publish, snapshot the newest 2–3 from
+           https://weekintheword.substack.com/feed as cards here. -->
+      <div class="reading-card">
+        <h3 class="rc-sub">The Saturday email</h3>
+        <p class="rc-teaser">Every Saturday, the email opens the week before you read it —
+        the same material the episode walks through, in writing, in your inbox:</p>
+        <ul class="substack-features">
+          <li><strong>The week's reading guide</strong> — the readings ahead, at week level, and where the story is going.</li>
+          <li><strong>Background notes</strong> — the context that makes the week's arc click.</li>
+          <li><strong>The Selah verse</strong> — the week's key verse, in full, to sit with.</li>
+        </ul>
+        <div class="substack-embed">
+          <iframe src="https://weekintheword.substack.com/embed" title="Subscribe to The Week in the Word on Substack" loading="lazy" scrolling="no"></iframe>
+        </div>
+        <p style="text-align:center; margin-top:1rem;"><a class="rc-link" data-config="substack" href="https://weekintheword.substack.com">Read The Week in the Word on Substack →</a></p>
+      </div>
     </div>
   </section>
 
@@ -128,11 +276,15 @@
   <section aria-labelledby="inbox-h">
     <div class="wrap">
       <div class="panel-dark">
-        <img class="mark" src="assets/img/week-ring-mark.svg" alt="" width="74" height="74">
+        <img class="mark" src="assets/img/week-ring-mark.svg" alt="" aria-hidden="true" width="74" height="74">
         <h2 id="inbox-h">Get the week in your inbox</h2>
-        <p>Episode notes, the week's Selah verse, and the occasional listener guide —
-        delivered on Substack, free. Read along, or just let it open the week for you.</p>
-        <a class="btn" data-config="substack" href="https://weekintheword.substack.com">Subscribe on Substack</a>
+        <p>Every Saturday email includes the week's reading list, background notes, and
+        the Selah verse — plus the full episode notes and the occasional listener guide.
+        Delivered on Substack, free. Read along, or just let it open the week for you.</p>
+        <div class="substack-embed">
+          <iframe src="https://weekintheword.substack.com/embed" title="Subscribe to The Week in the Word on Substack" loading="lazy" scrolling="no"></iframe>
+        </div>
+        <p style="margin-top:1.1rem;"><a class="btn" data-config="substack" href="https://weekintheword.substack.com">Subscribe on Substack</a></p>
       </div>
     </div>
   </section>
@@ -143,7 +295,7 @@
   <div class="wrap">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="assets/img/week-ring-mark.svg" alt="" width="54" height="54">
+        <img src="assets/img/week-ring-mark.svg" alt="" aria-hidden="true" width="54" height="54">
         <div>
           <div class="fb-name">The Week in the Word</div>
           <div class="fb-tag">The week ahead in Scripture — before you read it.</div>
@@ -170,7 +322,7 @@
       <div class="footer-col">
         <h3>Subscribe</h3>
         <ul>
-          <li><a data-config="substack" href="https://weekintheword.substack.com">Email notes on Substack</a></li>
+          <li><a data-config="substack" href="https://weekintheword.substack.com">Substack — weekly email &amp; show notes</a></li>
           <li><a data-config="rss" href="https://feeds.buzzsprout.com/2670555.rss">Podcast RSS feed</a></li>
         </ul>
       </div>

@@ -223,6 +223,98 @@ blockquote.verse .ref { display: block; margin-top: 0.6rem; font-size: 0.95rem; 
 .footer-fine { border-top: 1px solid var(--ink-soft); margin-top: 2rem; padding-top: 1.2rem; font-size: 0.85rem; color: #c9c1b4; }
 .footer-fine p { margin: 0 0 0.5rem; }
 
+/* ---------- Preview player card ---------- */
+.player-card {
+  display: flex; gap: 1.2rem; align-items: center;
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1.3rem 1.5rem; max-width: 44rem; margin: 0 auto;
+  box-shadow: 0 4px 16px rgba(42, 35, 32, 0.06);
+}
+.player-card img { width: 76px; height: 76px; border-radius: 50%; flex: none; }
+.player-main { flex: 1; min-width: 0; }
+.player-kicker {
+  font-size: 0.82rem; font-weight: 700; letter-spacing: 0.09em;
+  text-transform: uppercase; color: var(--persimmon-dark); margin: 0 0 0.15rem;
+}
+.player-title { font-size: 1.15rem; font-weight: 700; margin: 0 0 0.55rem; }
+.player-card audio { width: 100%; display: block; }
+.player-note { font-size: 0.9rem; color: var(--stone); margin: 0.55rem 0 0; }
+.player-section { padding-top: 0.4rem; padding-bottom: 0.4rem; }
+
+/* ---------- Listen: primary / directories / RSS copy ---------- */
+.listen-primary { margin-bottom: 0.4rem; }
+.dir-label {
+  text-align: center; color: var(--stone); font-size: 0.85rem; font-weight: 700;
+  letter-spacing: 0.09em; text-transform: uppercase; margin: 1.6rem 0 0.8rem;
+}
+.listen-muted .listen-btn { opacity: 0.75; }
+.rss-copy {
+  max-width: 56rem; margin: 1.1rem auto 0; text-align: center;
+}
+.rss-copy .rss-url {
+  display: inline-block; font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.9rem; background: #fff; border: 1px solid var(--line); border-radius: 8px;
+  padding: 0.45rem 0.8rem; margin-right: 0.5rem; word-break: break-all;
+}
+.copy-btn {
+  display: inline-block; background: var(--ink); color: var(--cream); font-weight: 700;
+  padding: 0.55rem 1.1rem; border-radius: 999px; border: 0; cursor: pointer; font-size: 0.92rem;
+  vertical-align: middle;
+}
+.copy-btn:hover { background: var(--ink-soft); }
+.rss-caption { color: var(--stone); font-size: 0.93rem; margin: 0.6rem auto 0; max-width: 34rem; }
+.copy-status { display: block; min-height: 1.2em; font-size: 0.88rem; color: var(--persimmon-dark); font-weight: 600; margin-top: 0.3rem; }
+.launch-banner {
+  max-width: 56rem; margin: 1.8rem auto 0; text-align: center;
+  background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--persimmon);
+  border-radius: 8px; padding: 0.9rem 1.2rem; font-size: 0.98rem;
+}
+
+/* ---------- Reading card (Inside Episode 0) ---------- */
+.reading-card {
+  background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1.8rem 1.7rem 1.4rem; max-width: 56rem; margin: 0 auto;
+}
+.reading-card .rc-teaser { font-size: 1.1rem; line-height: 1.6; margin: 0 0 1.4rem; }
+.reading-card h3.rc-sub {
+  font-size: 0.85rem; font-weight: 700; letter-spacing: 0.09em;
+  text-transform: uppercase; color: var(--persimmon-dark); margin: 1.5rem 0 0.7rem;
+}
+.reading-card h3.rc-sub:first-of-type { margin-top: 0; }
+.track-grid {
+  list-style: none; margin: 0; padding: 0;
+  display: grid; gap: 0.7rem; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+.track-grid li {
+  border: 1px solid var(--line); border-radius: 10px; padding: 0.8rem 0.95rem;
+  background: var(--cream);
+}
+.track-grid .track-name {
+  display: block; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--stone);
+}
+.track-grid .track-range { display: block; font-weight: 700; font-size: 1.08rem; margin: 0.15rem 0; }
+.track-grid .track-note { display: block; font-size: 0.88rem; color: var(--stone); line-height: 1.45; }
+.reading-card blockquote.verse { margin: 0.4rem 0 1rem; }
+.reading-card .rc-link { font-weight: 600; }
+
+/* ---------- Substack embed ---------- */
+.substack-embed { margin: 1.2rem auto 0; max-width: 30rem; }
+.substack-embed iframe {
+  width: 100%; max-width: 480px; height: 320px; border: 1px solid var(--line);
+  border-radius: 10px; background: #fff; display: block; margin: 0 auto;
+}
+.panel-dark .substack-embed iframe { border: 0; }
+.substack-features {
+  list-style: none; margin: 0 auto 0.4rem; padding: 0; max-width: 34rem;
+  display: grid; gap: 0.5rem; text-align: left;
+}
+.substack-features li { padding-left: 1.4rem; position: relative; }
+.substack-features li::before {
+  content: ""; position: absolute; left: 0; top: 0.62em;
+  width: 8px; height: 8px; border-radius: 50%; background: var(--persimmon);
+}
+
 /* ---------- Small screens ---------- */
 @media (max-width: 640px) {
   .hero { padding-top: 2.4rem; }
@@ -232,4 +324,6 @@ blockquote.verse .ref { display: block; margin-top: 0.6rem; font-size: 0.95rem; 
   .site-nav { margin-left: 0; }
   .site-nav ul { gap: 1rem; }
   section { padding: 2rem 0; }
+  .player-card { flex-direction: column; text-align: center; padding: 1.2rem; }
+  .reading-card { padding: 1.3rem 1.1rem 1rem; }
 }
