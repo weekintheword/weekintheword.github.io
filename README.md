@@ -90,8 +90,10 @@ organization + repository for the show.
 
 ## Notes
 
-- The site never reproduces the reading plan itself — only week-level ranges and the
-  passages an episode discusses, per the show's standing rule.
+- The site never reproduces the reading plan itself. The only scripture reference
+  published for a week is the book and chapters of that week's arc passage, per the
+  show's standing rule (tightened 2026-12-10); the plan itself is always pointed to
+  Tyndale and its licensed sites/apps.
 - Episode descriptions, guides, and disclaimers on this site mirror the canonical
   documents in `../files/` — when those change, update the matching page here.
 - Do not rename `CNAME` or delete `.nojekyll`.
