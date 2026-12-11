@@ -324,6 +324,58 @@ blockquote.verse .ref { display: block; margin-top: 0.6rem; font-size: 0.95rem; 
   width: 8px; height: 8px; border-radius: 50%; background: var(--persimmon);
 }
 
+/* ---------- Dark mode ----------
+   Automatic only: follows the visitor's OS/browser setting
+   (prefers-color-scheme). No toggle, no script, no cookie.
+   Palette derived from the brand: Warm Ink darkened to a deep
+   warm ground (#1E1915), Warm Cream text, Soft Stone #8A8F98
+   (the brand's designated secondary text on dark), and the
+   light persimmon tint #FFB59D as the text-safe persimmon —
+   #E4572E itself stays on large/graphic accents (rules,
+   underlines, dots), where it measures 4.73:1 on the ground.
+   Measured pairs on the ground: cream 16.29:1, tint 10.25:1,
+   soft stone 5.36:1. On the card surface (#2B241F): cream
+   14.28:1, tint 8.98:1, soft stone 4.70:1. Filled buttons keep
+   --persimmon-deep with white text (4.88:1) in both schemes. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --stone: #8a8f98;
+    --line: #4e4238;
+    --persimmon-dark: #ffb59d; /* text-safe persimmon on the dark ground */
+    --surface: #2b241f;        /* lifted surface where light mode uses #fff */
+  }
+  body { background: #1e1915; color: var(--cream); }
+  a { color: var(--cream); }
+  :focus-visible { outline-color: var(--persimmon-dark); }
+  .skip-link { background: var(--persimmon-deep); }
+  .site-header { background: #1e1915; }
+  .listen-btn, .card, blockquote.verse, .method, .episode, .host-card,
+  .disclaimer, .player-card, .rss-url, .launch-banner, .reading-card {
+    background: var(--surface);
+  }
+  .listen-btn { border-color: var(--cream); }
+  .listen-btn:hover { color: var(--cream); box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45); }
+  .listen-btn.is-pending { background: transparent; }
+  .player-card { box-shadow: 0 4px 16px rgba(0, 0, 0, 0.4); }
+  .hero .next-episode { border-color: var(--cream); }
+  .disclaimer { border-left-color: var(--cream); }
+  .episode .ep-meta strong { color: var(--cream); }
+  .panel-dark { background: #362e29; }
+  /* --persimmon-dark is the light tint in this scheme, so the
+     button hover names its dark-scheme fill directly (white
+     text on #B23E1E measures 5.83:1). */
+  .btn:hover { background: #b23e1e; }
+  /* Ink-filled buttons flip to cream so they stay visible
+     and distinct on the dark ground (ink text 14.43:1). */
+  .btn.btn-ink, .copy-btn { background: var(--cream); color: var(--ink); }
+  .btn.btn-ink:hover, .copy-btn:hover { background: #e3ddd2; color: var(--ink); }
+  .track-grid li { background: #1e1915; }
+  .rss-copy .rss-url { background: var(--surface); }
+  /* The Substack embed's own content is a light card served by
+     Substack; its white background is the embed's chrome, kept. */
+}
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -342,9 +394,35 @@ blockquote.verse .ref { display: block; margin-top: 0.6rem; font-size: 0.95rem; 
   .page-head h1 { font-size: 1.85rem; }
   .site-nav { margin-left: 0; }
   .site-nav ul { gap: 1rem; }
+  /* Tap targets: nav links measured ~30px tall and the copy
+     button ~34px — discrete controls get ≥40px here. Footer
+     list links get padded boxes clear of the 24px AA floor. */
+  .site-nav a { padding: 0.6rem 0; }
+  .episode summary { padding: 0.5rem 0; }
+  .copy-btn { padding: 0.85rem 1.1rem; }
+  .footer-col li a { display: inline-block; padding: 0.5rem 0; }
   section { padding: 2rem 0; }
   .player-card { flex-direction: column; text-align: center; padding: 1.2rem; }
   .player-head { flex-direction: column; gap: 0.6rem; }
   .player-watch { text-align: center; }
   .reading-card { padding: 1.3rem 1.1rem 1rem; }
+}
+
+/* ---------- Landscape phones ----------
+   Short, wide viewports fall between the desktop layout and
+   the ≤640px block: the header otherwise keeps its full
+   two-row height in a ~360px-tall viewport. Compact brand,
+   same ≥40px nav targets as portrait. */
+@media (min-width: 641px) and (max-height: 500px) and (orientation: landscape) {
+  .site-header .wrap { padding-top: 0.45rem; padding-bottom: 0.45rem; }
+  .brand img { width: 38px; height: 38px; }
+  .brand .brand-name { font-size: 1rem; }
+  .brand .brand-tag { display: none; }
+  .site-nav ul { gap: 1rem; }
+  .site-nav a { padding: 0.6rem 0; }
+  .episode summary { padding: 0.5rem 0; }
+  .copy-btn { padding: 0.85rem 1.1rem; }
+  .footer-col li a { display: inline-block; padding: 0.5rem 0; }
+  .hero { padding-top: 1.8rem; }
+  section { padding: 1.9rem 0; }
 }
