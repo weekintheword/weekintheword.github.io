@@ -192,6 +192,16 @@ blockquote.verse .ref { display: block; margin-top: 0.6rem; font-size: 0.95rem; 
 .episode .fineprint { font-size: 0.85rem; color: var(--stone); margin-top: 0.7rem; }
 .episode .fineprint p { margin: 0 0 0.6rem; }
 
+/* ---------- Songs ---------- */
+.song-card .video-embed {
+  position: relative; aspect-ratio: 16 / 9; margin: 0 0 1rem;
+  background: var(--ink); border-radius: calc(var(--radius) * 0.6); overflow: hidden;
+}
+.song-card .video-embed iframe {
+  position: absolute; inset: 0; width: 100%; height: 100%; border: 0;
+}
+.song-card .song-credit { font-size: 0.85rem; color: var(--stone); margin: 0; }
+
 /* ---------- Hosts ---------- */
 .hosts { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
 .host-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
