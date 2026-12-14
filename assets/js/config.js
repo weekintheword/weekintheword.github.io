@@ -29,8 +29,8 @@ window.WITW_CONFIG = {
   rss: "https://feeds.buzzsprout.com/2670555.rss",
 
   /* ★ LAUNCH TRAILER — the homepage player card is a static
-     YouTube embed in index.html (video ID Osa6VaQGq0s, the
-     launch trailer published 2026-12-10). It is NOT driven by
+     YouTube embed in index.html (video ID wcmE-TdpI_Y, the
+     dark launch trailer — Trailer 1A — published 2026-12-14). It is NOT driven by
      this config. To swap in a future trailer, change the video
      ID in that iframe's src — nothing else to edit. */
 
