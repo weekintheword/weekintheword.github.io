@@ -15,7 +15,7 @@ window.WITW_CONFIG = {
   listen: {
     apple:   "",   // e.g. "https://podcasts.apple.com/us/podcast/the-week-in-the-word/id0000000000"
     spotify: "",   // e.g. "https://open.spotify.com/show/…"
-    amazon:  "",   // e.g. "https://music.amazon.com/podcasts/…"
+    amazon:  "https://music.amazon.com/podcasts/c8f0b80c-cddd-43b5-9f9d-d69ee48b381c",   // live 2026-12-15
     youtube: "https://www.youtube.com/@WeekInTheWord"  // channel is live now
   },
 
