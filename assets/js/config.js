@@ -13,7 +13,7 @@ window.WITW_CONFIG = {
      Apple/Spotify/Amazon submissions happen after Episode 0
      publishes on Buzzsprout. */
   listen: {
-    apple:   "",   // e.g. "https://podcasts.apple.com/us/podcast/the-week-in-the-word/id0000000000"
+    apple:   "https://podcasts.apple.com/us/podcast/week-in-the-word/id6845307015",   // live 2026-12-16
     spotify: "https://open.spotify.com/show/4t2L84s5grOJriduuymmvK",   // live 2026-12-15
     amazon:  "https://music.amazon.com/podcasts/c8f0b80c-cddd-43b5-9f9d-d69ee48b381c",   // live 2026-12-15
     youtube: "https://www.youtube.com/@WeekInTheWord"  // channel is live now
